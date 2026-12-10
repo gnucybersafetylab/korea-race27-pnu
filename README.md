@@ -10,7 +10,13 @@ From this folder:
 python3 -m http.server 8270 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:8270/. For preview from the parent repository, serve the repository and open `/microsites/pnu27/`.
+Open http://127.0.0.1:8270/. This repository is the standalone site root.
+
+For a public preview on the already allowed port 8200:
+
+```sh
+python3 -m http.server 8200 --bind 0.0.0.0
+```
 
 ## Editing
 
@@ -22,15 +28,25 @@ Edit the fourteen HTML pages directly. Shared styles and interactions live in `a
 - `assets/favicon.png`: reused from the 2026 site.
 - `CNAME`: standalone site custom domain, pnu27.roboracer.or.kr.
 
-## Publish separately
+## Repository and deployment
 
-1. Use **the contents of this folder** as the root of a separate static-site repository/artifact. Do not publish the parent repository root as pnu27.
-2. For GitHub Pages, publish this artifact/repository and set its custom domain to `pnu27.roboracer.or.kr`. Include `CNAME` and `.nojekyll`.
-3. In the DNS provider, create a CNAME record for `pnu27` pointing to the GitHub Pages account hostname `gnucybersafetylab.github.io` (no scheme or path). This assumes the new site is hosted under that GitHub account. Follow the host's custom-domain verification and HTTPS flow.
-4. Confirm HTTPS, all fourteen pages, application download, mobile menu and contact links on the actual domain.
-5. After the subdomain is live, change the main Korea site's 2027 event-card link in `race/index.html` from its preview path to `https://pnu27.roboracer.or.kr/`.
+- Local folder: `/home/jin/hompages/org/korea-race27-pnu`
+- GitHub repository: `gnucybersafetylab/korea-race27-pnu`
+- Publishing source: `main` branch, `/` (root), GitHub Pages.
+- Custom domain: `pnu27.roboracer.or.kr`
+- DNS: CNAME host `pnu27` → `gnucybersafetylab.github.io.` (TTL 600).
+- Enable Enforce HTTPS in GitHub Pages after DNS and certificate provisioning complete.
+- The root `CNAME` and `.nojekyll` are included. No build step is required.
 
-A nested `CNAME` alone does not register the new domain on the existing parent site. The parent `CNAME` for www.roboracer.or.kr is deliberately untouched. No remote repository, hosting, DNS or publication changes were made in this implementation.
+Normal updates:
+
+```sh
+git add <changed-files>
+git commit -m "Describe the update"
+git push origin main
+```
+
+This site was extracted from `gnucybersafetylab.github.io/microsites/pnu27` with its Git history preserved. The Korea homepage repository keeps the event link to `https://pnu27.roboracer.or.kr/`; it no longer hosts a duplicate site. Historical design documents under `docs/superpowers/` describe the original development layout; this README defines the current deployment structure. The 2026 site remains independently maintained in `../korea-race25-pnu`.
 
 ## Content status
 
