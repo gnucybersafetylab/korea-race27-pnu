@@ -43,6 +43,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible,summary:focus-visi
 .nav-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}
 .nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--yellow);color:var(--ink);font-weight:800;font-size:14px;text-decoration:none;padding:9px 18px;border-radius:999px;white-space:nowrap;transition:transform .15s,background .15s}
 .nav-cta:hover{background:#ffe083;transform:translateY(-1px)}
+.menu-cta{display:none}
 .nav-cta[aria-current]{box-shadow:0 0 0 3px rgba(255,211,87,.35)}
 .language-switch{display:flex;align-items:center;font-size:12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:3px}
 .language-switch a,.language-switch span{padding:4px 10px;text-decoration:none;border-radius:999px;line-height:1.5}
@@ -374,6 +375,8 @@ dialog>a{display:inline-block;margin-top:15px;font-size:14px}
   .brand .brand-wordmark{font-size:20px}
   .brand .brand-korea{font-size:8px;margin-left:5px}
   .nav-cta{display:none}
+  .site-menu a.menu-cta{display:block;background:var(--yellow);color:var(--ink);font-weight:800;text-align:center;margin-top:8px}
+  .home-hero h1{font-size:clamp(30px,9.4vw,44px);white-space:nowrap}
   .home-hero .hero-inner{padding:64px 0 36px}
   .home-hero .hero-inner,.hero-facts,.page-hero .hero-inner,.hero-wrap,.footer-inner,.footer-bottom{margin-left:22px;margin-right:22px}
   .home-hero{background-position:62% center}

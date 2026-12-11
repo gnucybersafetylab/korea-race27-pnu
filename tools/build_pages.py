@@ -142,6 +142,7 @@ def nav(c):
     else:
         sw = f'<a href="{c.other()}" lang="ko" hreflang="ko">한국어</a><span lang="en" aria-current="true">English</span>'
     cta_cur = ' aria-current="page"' if c.key == "reg" else ""
+    items += f'<a class="menu-cta" href="{c.to("reg")}"{cta_cur}>{c.label["reg"]} →</a>'
     return f'''  <nav class="site-nav" aria-label="{ui['navlabel']}"><div class="nav-inner"><a class="brand" href="https://www.roboracer.or.kr/" aria-label="RoboRacer Korea"><span class="brand-wordmark"><b>ROBO</b>RACER<span class="brand-korea">KOREA</span></span><small>{ui['sub']}</small></a><div class="site-menu" id="site-menu">{items}</div><div class="nav-actions"><a class="nav-cta" href="{c.to('reg')}"{cta_cur}>{c.label['reg']} <span aria-hidden="true">→</span></a><div class="language-switch" role="group" aria-label="{ui['langlabel']}">{sw}</div><button class="menu-toggle" aria-expanded="false" aria-controls="site-menu" hidden>{ui['menu']} <span aria-hidden="true">☰</span></button></div></div></nav>
 '''
 
