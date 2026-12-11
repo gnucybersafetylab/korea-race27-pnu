@@ -20,7 +20,7 @@ python3 -m http.server 8200 --bind 0.0.0.0
 
 ## Editing
 
-Edit the fourteen HTML pages directly. Shared styles and interactions live in `assets/site.css` and `assets/site.js`. Navigation/footer markup is repeated: update it across all fourteen pages when needed. All local links are relative and work from both a folder preview and a standalone domain root.
+The fourteen HTML pages (Korean + English) are generated from `tools/build_pages.py`, which holds the shared navigation, footer, page chrome and all copy. Edit that file and run `python3 tools/build_pages.py`; the output is plain static HTML committed to the repo (hosting needs no build). Shared styles and interactions live in `assets/site.css` and `assets/site.js`. All local links are relative and work from both a folder preview and a standalone domain root.
 
 - `assets/poster.png`: supplied official poster, unchanged.
 - `downloads/2027-roboracer-application.hwp`: supplied original HWP, unchanged. Teams must fill it out and submit PDF with required documents.
