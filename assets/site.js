@@ -38,3 +38,16 @@ document.querySelectorAll("[data-copy]").forEach((button) => {
     }
   });
 });
+document.querySelectorAll("[data-dday]").forEach((el) => {
+  const remaining = new Date(el.dataset.dday).getTime() - Date.now();
+  if (Number.isNaN(remaining)) return;
+  const en = document.documentElement.lang === "en";
+  if (remaining < 0) {
+    el.textContent = el.dataset.done || (en ? "Closed" : "마감");
+    el.classList.add("is-closed");
+  } else {
+    const days = Math.floor(remaining / 86400000);
+    el.textContent = days === 0 ? "D-Day" : "D-" + days;
+  }
+  el.hidden = false;
+});
