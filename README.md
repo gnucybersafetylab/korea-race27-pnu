@@ -20,7 +20,7 @@ python3 -m http.server 8200 --bind 0.0.0.0
 
 ## Editing
 
-The fourteen HTML pages (Korean + English) are generated from `tools/build_pages.py`, which holds the shared navigation, footer, page chrome and all copy. Edit that file and run `python3 tools/build_pages.py`; the output is plain static HTML committed to the repo (hosting needs no build). Shared styles and interactions live in `assets/site.css` and `assets/site.js`. All local links are relative and work from both a folder preview and a standalone domain root.
+The fourteen HTML pages (Korean + English) are generated from `tools/build_pages.py`, which holds the shared navigation, footer and page chrome; `tools/event_content.py` holds the rules and detailed timetable content. Edit that file and run `python3 tools/build_pages.py`; the output is plain static HTML committed to the repo (hosting needs no build). Shared styles and interactions live in `assets/site.css` and `assets/site.js`. All local links are relative and work from both a folder preview and a standalone domain root.
 
 - `assets/poster.png`: supplied official poster, unchanged.
 - `downloads/2027-roboracer-application.hwp`: supplied original HWP, unchanged. Teams must fill it out and submit PDF with required documents.
@@ -50,7 +50,7 @@ This site was extracted from `gnucybersafetylab.github.io/microsites/pnu27` with
 
 ## Content status
 
-Dates, location, eligibility, organizers, awards, contact and registration deadline come from the supplied 2027 poster. Submission requirements and filename format come from the HWP application. The official 2027 detailed schedule, rules, stream and results remain pending. No 2026 participant list, personal details or results were copied.
+Dates, location, eligibility, organizers, awards, contact and registration deadline come from the supplied 2027 poster. Submission requirements and filename format come from the HWP application. The rules revised 2026-12-28 and the supplied draft detailed schedule are published in Korean and summarized in English. Technical material is due January 17 (separate from the January 8 application deadline). The timetable remains explicitly marked as a draft; streams and results remain pending. Original HWP downloads are preserved unchanged. See `docs/2026-12-31-event-update/analysis.md` for the comparison and source notes. No 2026 participant list, personal details or results were copied.
 
 ## Languages
 

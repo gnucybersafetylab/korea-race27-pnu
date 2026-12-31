@@ -403,3 +403,12 @@ dialog>a{display:inline-block;margin-top:15px;font-size:14px}
 @media(min-width:1500px){.home-hero .hero-inner{padding-top:136px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 @media print{.site-nav,.jump,.menu-toggle,.nav-cta{display:none}.hero{color:#000;background:none}}
+
+/* Full rule text and draft schedule tables. */
+.rules-copy h3{margin-top:36px}
+.rules-copy h4{margin-top:24px}
+.rules-copy p{line-height:1.8;overflow-wrap:anywhere}
+.rules-copy figure{margin:24px 0}
+.rules-copy img{max-width:100%;height:auto}
+.rules-copy figcaption{color:var(--muted);font-size:14px}
+.table-scroll caption{text-align:left;padding:16px;font-weight:700}
