@@ -215,11 +215,15 @@ ORG = {
     "ko": ("주최·주관·후원", "함께 만드는 자율주행 레이스",
            [("공동 주최", "부산대학교 · 전북대학교"),
             ("공동 주관", "부산대학교 앵커사업단 · 전북대학교 앵커사업단 · UNIST · 경상국립대학교"),
-            ("후원", "르노코리아")]),
+            ("후원", "르노코리아"),
+            ("조직구성원", "안석영 학부장 · 이하범 부학부장 외"),
+            ("대회 운영 책임", "정다솔 교수")]),
     "en": ("ORGANIZERS & SPONSOR", "The people behind the race",
            [("Co-hosts", "Pusan National University · Jeonbuk National University"),
             ("Co-organizers", "Pusan National University ANCHOR Project Group · Jeonbuk National University ANCHOR Project Group · UNIST · Gyeongsang National University"),
-            ("Sponsor", "Renault Korea")]),
+            ("Sponsor", "Renault Korea"),
+            ("Organizing members", "Seokyoung Ahn (Head of School) · Habeom Lee (Associate Head of School) and others"),
+            ("Event operations lead", "Prof. Da Sol Jeong")]),
 }
 
 
